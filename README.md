@@ -8,6 +8,4 @@ This repository contains solution files and problem statements for the Goldman S
 - `ETF Proxy Models — NAV, Risk and Hedging (Problem 2)/` - ETF Proxy Models solution and problem statement.
 - `Regime Navigator Adaptive Portfolio Construction (Problem 3)/` - Regime Navigator adaptive portfolio solution, sample data, local backtester, and problem statement.
 
-## Notes
 
-Each challenge expects a different HackerRank input/output interface. Submit only the corresponding solution file for that specific problem.
