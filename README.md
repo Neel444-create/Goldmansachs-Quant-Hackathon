@@ -4,13 +4,10 @@ This repository contains solution files and problem statements for the Goldman S
 
 ## Contents
 
-- `candidate_pack/python/solution_template.py` - Regime Navigator adaptive portfolio solution.
-- `etf_proxy_solution.py` - ETF Proxy Models solution for NAV, risk, and hedging JSON tasks.
-- `bermudan_solution.py` - Bermudan swaption pricing solution.
-- `problem_statements/` - problem statements and summaries for the included challenges.
-- `candidate_pack/` - bundled Regime Navigator candidate pack, including sample data and local backtester.
+- `Bermudan Swaption Pricing (Problem 1)/` - Bermudan swaption pricing solution and problem statement summary.
+- `ETF Proxy Models — NAV, Risk and Hedging (Problem 2)/` - ETF Proxy Models solution and problem statement.
+- `Regime Navigator Adaptive Portfolio Construction (Problem 3)/` - Regime Navigator adaptive portfolio solution, sample data, local backtester, and problem statement.
 
 ## Notes
 
 Each challenge expects a different HackerRank input/output interface. Submit only the corresponding solution file for that specific problem.
-
