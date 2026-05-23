@@ -1,5 +1,25 @@
-__pycache__/
-*.pyc
-.pytest_cache/
-.DS_Store
+# Dependency directories
+node_modules/
 
+# Python cache and virtual environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Environment and local configuration
+.env
+.env.*
+!.env.example
+
+# Build and coverage outputs
+dist/
+build/
+coverage/
+htmlcov/
+.pytest_cache/
+
+# OS/editor files
+.DS_Store
+.vscode/
+.idea/
