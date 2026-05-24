@@ -1,11 +1,10 @@
-# Goldman Sachs India Hackathon 2026 - Quant
+# Goldman Sachs India Hackathon 2026
 
-This repository contains solution files and problem statements for the Goldman Sachs India Hackathon 2026 Quant challenges I worked on.
+This repository contains solution files and problem statements for the Goldman Sachs India Hackathon 2026 Quant and CS challenges I worked on.
 
 ## Contents
 
-- `Bermudan Swaption Pricing (Problem 1)/` - Bermudan swaption pricing solution and problem statement summary.
-- `ETF Proxy Models — NAV, Risk and Hedging (Problem 2)/` - ETF Proxy Models solution and problem statement.
-- `Regime Navigator Adaptive Portfolio Construction (Problem 3)/` - Regime Navigator adaptive portfolio solution, sample data, local backtester, and problem statement.
+- `Quant/` - Quant challenge solutions, problem statements, sample data, and local tooling.
+- `CS/` - CS challenge solutions, problem statements, and sample test artifacts.
 
 

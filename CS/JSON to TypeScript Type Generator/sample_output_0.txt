@@ -1,0 +1,132 @@
+export interface RootType {
+  active: boolean;
+  age: number;
+  name: string;
+}
+---
+export interface RootType {
+  email?: null | string;
+  id: number;
+  name: string;
+}
+---
+export interface Address {
+  city: string;
+  street: string;
+  zip?: string;
+}
+
+export interface RootType {
+  address: Address;
+  id: number;
+  name: string;
+}
+---
+export interface Metadata {
+  source: string;
+}
+
+export interface RootType {
+  id: number;
+  metadata?: Metadata;
+  scores: number[];
+  tags: string[];
+}
+---
+export interface RootType {
+  id: number | string;
+  items: (boolean | null | number | string)[];
+  value: number | string;
+}
+---
+export interface Avatar {
+  height: number;
+  url: string;
+  width: number;
+}
+
+export interface Posts {
+  likes: number;
+  pinned?: boolean;
+  title: string;
+}
+
+export interface Profile {
+  avatar: Avatar | null;
+  name: string;
+}
+
+export interface RootType {
+  posts: Posts[];
+  user: User;
+}
+
+export interface Settings {
+  language?: string;
+  notifications: boolean;
+  theme: string;
+}
+
+export interface User {
+  profile: Profile;
+  settings: Settings;
+}
+---
+export interface RootType {}
+---
+export interface RootType {
+  a?: null;
+  b: null | number;
+}
+---
+export interface Address {
+  city: string;
+}
+
+export interface Address2 {
+  city: string;
+  zip: string;
+}
+
+export interface Billing {
+  address: Address;
+}
+
+export interface RootType {
+  billing: Billing;
+  shipping: Shipping;
+}
+
+export interface Shipping {
+  address: Address2;
+}
+---
+export interface Config {
+  retries: number;
+}
+
+export interface Data {
+  config?: Config | null;
+}
+---
+export interface RootType {
+  data: number[] | string;
+}
+---
+export interface Items {
+  count?: number;
+  label: string;
+}
+
+export interface RootType {
+  items: (Items | number | string)[];
+}
+---
+export interface Config {
+  config: Config2;
+  name: string;
+}
+
+export interface Config2 {
+  timeout: number;
+}
